@@ -229,7 +229,8 @@
 		["ConstructionCrew.png", "Crocodile Construction Crew"],
 		["MuscleBeach.png"],
 		["CrocodileChess.png"],
-		["Bar.png", "Crocodile at the Bar"]
+		["Bar.png", "Crocodile at the Bar"],
+		["StumpSpeech.png", "Crocodile Stump Speech"]
 	],
 	"Too Much Non Pig": [
 		["WaterOwlOne.png", "Mom and Grandma Waterskiing"],
