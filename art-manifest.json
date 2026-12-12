@@ -281,7 +281,8 @@
 		["UFO.png", "UFO"],
 		["Kitchen.png", "Working in a Restaurant"],
 		["Knockout.png"],
-		["CrocDoc.png", "Doctor Crocodile"]
+		["CrocDoc.png", "Doctor Crocodile"],
+		["GoneWishing.png", "Gone Fishing"]
 	],
     "Programming": [
         ["Shaving.png", "Shaving with Programming"],
