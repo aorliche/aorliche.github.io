@@ -285,7 +285,9 @@
 		["GoneWishing.png", "Gone Fishing"],
 		["TechnicalKnockout.png"],
 		["FigureSkating.png"],
-		["SmoothCrocodile.png"]
+		["SmoothCrocodile.png"],
+		["PigGrocery.png", "Picking Up a Pig at the Grocery Store"],
+		["SlaughterhousePig.png"]
 	],
     "Programming": [
         ["Shaving.png", "Shaving with Programming"],
