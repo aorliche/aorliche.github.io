@@ -288,7 +288,8 @@
 		["SmoothCrocodile.png"],
 		["PigGrocery.png", "Picking Up a Pig at the Grocery Store"],
 		["SlaughterhousePig.png"],
-		["FloatingAway.png"]
+		["FloatingAway.png"],
+		["Skiing.png", "Going Skiing"]
 	],
     "Programming": [
         ["Shaving.png", "Shaving with Programming"],
